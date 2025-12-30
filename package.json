@@ -1,0 +1,19 @@
+{
+  "name": "jenkins-practice",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:specific": "npx playwright test --grep sep-practices2.spec.js",
+    "test:tag": "npx playwright test --grep @tagName",
+    "report": "npx playwright show-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^24.10.4"
+  }
+}
